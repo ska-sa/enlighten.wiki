@@ -1,1 +1,3 @@
-Welcome to the ska-tm-mbse-plugin wiki!
+## Welcome to the SKA-TM MBSE-Plugin wiki!
+
+* [How to install the plugin?](https://github.com/ska-sa/ska-tm-mbse-plugin/wiki/Installing-plugin)
