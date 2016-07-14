@@ -13,11 +13,11 @@ In order to maintain high quality standards it is important that the releases ar
 
 4. In Eclipse, right click on 'buildDistribution.xml' and choose 'Run As -> Ant Build'. Ensure there are no errors.
 
-5. Rename the newly created 'MBSEPlugin.jar' and 'MBSEPlugin.zip' files to the appropriate version using the format shown in the following example: 
-```
-MBSEPlugin.jar -> MBSEPlugin-v18SKA5.jar
-MBSEPlugin.jar -> MBSEPlugin-v18SKA5.zip
-```
+5. Rename the newly created 'MBSEPlugin.jar' and 'MBSEPlugin.zip' files to the appropriate version using the format shown in the following example:
+  ```
+  MBSEPlugin.jar -> MBSEPlugin-v18SKA5.jar
+  MBSEPlugin.jar -> MBSEPlugin-v18SKA5.zip 
+  ```
 
 6. On github go to the [ska-tm-mbse-plugin releases page](https://github.com/ska-sa/ska-tm-mbse-plugin/releases) and choose 'Draft a new release'.
 
@@ -26,7 +26,9 @@ MBSEPlugin.jar -> MBSEPlugin-v18SKA5.zip
   * 'Release title' should also show the appropriate version with an optional short message e.g. '18.SKA5: support multiple elements'
   * 'Description' should always be completed with a more detailed description of the changes the release offers compared to the previous release.
 
-8. Choose 'Publish Release'.
+8. Attach both the renamed output files i.e. the .jar and the .zip files.
+
+9. Choose 'Publish Release'.
 
 
 
