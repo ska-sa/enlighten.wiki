@@ -22,9 +22,9 @@ In order to maintain high quality standards it is important that the releases ar
 6. On github go to the [ska-tm-mbse-plugin releases page](https://github.com/ska-sa/ska-tm-mbse-plugin/releases) and choose 'Draft a new release'.
 
 7. Fill in the release details as follows:
-  * 'Tag version' should be the appropriate version e.g. '18.SKA5'
-  * 'Release title' should also show the appropriate version with an optional short message e.g. '18.SKA5: support multiple elements'
-  * 'Description' should always be completed with a more detailed description of the changes the release offers compared to the previous release.
+  * 'Tag version' should be the appropriate version e.g. `18.SKA5`
+  * 'Release title' should also show the appropriate version with an optional short message e.g. `18.SKA5: support multiple elements`
+  * `Description` should always be completed with a more detailed description of the changes the release offers compared to the previous release.
 
 8. Attach both the renamed output files i.e. the .jar and the .zip files.
 
