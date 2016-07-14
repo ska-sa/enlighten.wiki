@@ -30,6 +30,9 @@ In order to maintain high quality standards it is important that the releases ar
 
 9. Choose 'Publish Release'.
 
+## Notes
+
+* *Always ensure the plugin has been properly tested before release.*
 
 
 
